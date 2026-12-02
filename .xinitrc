@@ -1,4 +1,5 @@
 xrdb -merge /home/thomas/.config/dwm/.Xresources
+bash /home/thomas/.config/dwm/shskript.sh
 sudo systemctl start cronie
 picom --vsync &
 dunst &
