@@ -12,3 +12,4 @@ picom
 batsignal
 dunst
 cron
+terminus-font
