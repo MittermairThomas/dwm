@@ -93,7 +93,15 @@ static const Key keys[] = {
     //Switch throu windows on a tag
     { MODKEY,                       XK_q,      focusstack,     {.i = -1 } },
 	{ MODKEY,                       XK_w,      focusstack,     {.i = +1 } },
-	
+
+    //Swithing monitor
+	{ MODKEY,                       XK_comma,      focusmon,     {.i = -1 } },
+	{ MODKEY,                       XK_period,     focusmon,     {.i = +1 } },
+    
+    //Taging Monitoors
+    { MODKEY|ShiftMask,             XK_comma,      tagmon,       {.i = -1 } },
+    { MODKEY|ShiftMask,             XK_period,     tagmon,       {.i = +1 } },
+
     //{ MODKEY,                       XK_i,      incnmaster,     {.i = +1 } },
 	//{ MODKEY,                       XK_d,      incnmaster,     {.i = -1 } },
     
