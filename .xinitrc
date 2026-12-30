@@ -7,5 +7,6 @@ pkill -x batsignal
 batsignal -bip -W "Battery at 15%" -C "Battery at 5%" -P "Battery charging"
 xset s off
 xset -dpms
-feh --bg-fill /home/thomas/.config/dwm/wallpaper.jpg
+feh --bg-fill /home/thomas/.config/dwm/background/mountain.jpg
+dbus-update-activation-environment --systemd DISPLAY XAUTHORITY
 exec dwm
