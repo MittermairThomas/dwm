@@ -1,11 +1,12 @@
 Copy .xinitrc to ~
-In order to start without sudo-password, add the start of "cron" to the souderus file with NOPASSWD, or use password when starting
+In order to start without password, add the start of "cron" to the souderus/doas.conf file with no password option
 
 Required pacages:
 xinit
 xrdb
 xdpyinfo
 xsetroot
+
 maim
 brightnessctl
 amixer
@@ -14,3 +15,4 @@ batsignal
 dunst
 cron
 terminus-font
+dmenu
