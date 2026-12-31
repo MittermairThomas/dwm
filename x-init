@@ -1,10 +1,10 @@
 xrdb -merge /home/thomas/.config/dwm/.Xresources
 bash /home/thomas/.config/dwm/shskript.sh
-doas systemctl start cronie
-picom -b --vsync --config /home/thomas/.config/dwm/picom.conf
+doas -n /usr/bin/systemctl start cronie
+picom --vsync --config /home/thomas/.config/dwm/picom.conf &
 dunst &
 pkill -x batsignal
-batsignal -bip -W "Battery at 15%" -C "Battery at 5%" -P "Battery charging"
+batsignal -bip -W "Battery at 15%" -C "Battery at 5%" -P "Battery charging" &
 xset s off
 xset -dpms
 feh --bg-fill /home/thomas/.config/dwm/wallpaper/mountain.jpg
