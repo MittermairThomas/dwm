@@ -84,8 +84,8 @@ static const Key keys[] = {
 	{ MODKEY,                       XK_b,      togglebar,      {0} },
 
     //Show all windows
-    { MODKEY,                       XK_0,      tag,            {.ui = ~0} },
-    { MODKEY,                       XK_0,      view,           {.ui = ~0} },
+    //{ MODKEY,                       XK_0,      tag,            {.ui = ~0} },
+    //{ MODKEY,                       XK_0,      view,           {.ui = ~0} },
     
     { MODKEY,                       XK_h,      setmfact,       {.f = -0.05} },
 	{ MODKEY,                       XK_j,      setmfact,       {.f = +0.05} },
