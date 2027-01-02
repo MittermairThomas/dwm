@@ -1,12 +1,23 @@
-xrdb -merge /home/thomas/.config/dwm/.Xresources
-bash /home/thomas/.config/dwm/shskript.sh
-doas -n /usr/bin/systemctl start cronie
+#cleanup
+pkill -x batsignal 2>/dev/null
+
+#Keep monitor on
+xset s off -dpms &
+
+#Init bar
+bash /home/thomas/.config/dwm/shskript.sh &
+
+#Visuals
 picom --vsync --config /home/thomas/.config/dwm/picom.conf &
+feh --bg-fill /home/thomas/.config/dwm/wallpaper/mountain.jpg &
+
+#Notify whan battery is low
 dunst &
-pkill -x batsignal
 batsignal -bip -W "Battery at 15%" -C "Battery at 5%" -P "Battery charging" &
-xset s off
-xset -dpms
-feh --bg-fill /home/thomas/.config/dwm/wallpaper/mountain.jpg
-dbus-update-activation-environment --systemd DISPLAY XAUTHORITY
+
+dbus-update-activation-environment --systemd DISPLAY XAUTHORITY &
+
+#X-Server settings
+xrdb -merge /home/thomas/.config/dwm/.Xresources
+
 exec dwm
